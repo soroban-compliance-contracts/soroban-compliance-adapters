@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "adapters/smile-identity",
+    "adapters/quadrata",
+    "sep8",
+    "examples/stablecoin",
+    "examples/security-token",
+]
+resolver = "2"
+
+[workspace.dependencies]
+soroban-sdk = { version = "22.0.7" }
+soroban-compliance-primitives = { path = "../soroban-compliance-primitives" }

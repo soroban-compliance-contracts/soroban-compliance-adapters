@@ -1,0 +1,23 @@
+{
+  "name": "soroban-compliance-cli",
+  "version": "0.1.0",
+  "description": "CLI for deploying and managing soroban-compliance-adapters contracts",
+  "type": "module",
+  "bin": {
+    "compliance": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.1.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.5"
+  }
+}
